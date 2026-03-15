@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="../styles/main.css">
+<style>
+
+/* basic selectors */
+p{color:blue;}
+.class1{color:red;}
+#id1{color:green;}
+*{font-family:Arial;}
+h2{color:purple;}
+
+/* attribute selectors */
+input[type="text"]{border:2px solid blue;}
+a[target="_blank"]{color:red;}
+img[alt]{border:3px solid black;}
+
+/* combinators */
+div p{color:orange;}
+div > h3{color:blue;}
+h2 + p{background:lightgray;}
+h2 ~ p{font-style:italic;}
+
+/* pseudo classes */
+a:hover{color:red;}
+li:first-child{color:green;}
+li:last-child{color:blue;}
+input:focus{background:yellow;}
+button:active{background:red;}
+
+/* pseudo elements */
+p::first-letter{font-size:30px;}
+p::first-line{color:purple;}
+
+</style>
+</head>
+
+<body>
+
+<h2>Selectors Practice</h2>
+
+<p class="class1">Paragraph example</p>
+<p id="id1">Second paragraph</p>
+
+<input type="text">
+
+<ul>
+<li>Item1</li>
+<li>Item2</li>
+<li>Item3</li>
+</ul>
+
+<button>Click</button>
+
+</body>
+</html>

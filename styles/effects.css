@@ -1,0 +1,16 @@
+img{
+transition:0.3s;
+}
+
+img:hover{
+transform:scale(1.1);
+}
+
+.rotate:hover{
+transform:rotate(10deg);
+}
+
+.shadow{
+box-shadow:5px 5px 10px gray;
+}
+

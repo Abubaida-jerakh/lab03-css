@@ -1,0 +1,27 @@
+body{
+font-family:'Roboto',sans-serif;
+}
+
+.small{
+font-size:12px;
+}
+
+.medium{
+font-size:20px;
+}
+
+.large{
+font-size:32px;
+}
+
+.center{
+text-align:center;
+}
+
+.upper{
+text-transform:uppercase;
+}
+
+.shadow{
+text-shadow:2px 2px 4px gray;
+}
